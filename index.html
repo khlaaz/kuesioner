@@ -174,7 +174,7 @@ const PAGES=[
   {id:'pengasuh',t:'one',l:'Sebagian besar masa kecil hingga SMA, Anda dibesarkan oleh siapa?',o:[[1,'Ayah dan ibu'],[2,'Ayah saja'],[3,'Ibu saja'],[4,'Wali (bukan ayah atau ibu kandung)']]},
   {id:'hub_wali',t:'one',l:'Apa hubungan Anda dengan wali tersebut?',show:()=>A.pengasuh===4,o:[[1,'Kakek/nenek'],[2,'Paman/bibi'],[3,'Kakak'],[4,'Ayah atau ibu tiri'],[5,'Lainnya']]},
   {id:'pend_wali',t:'sel',l:'Pendidikan terakhir wali',show:()=>A.pengasuh===4,o:PEND.slice(0,9)}]},
- {sec:2,title:'Rumah keluarga',intro:'Pertanyaan berikut tentang <b>rumah keluarga tempat Anda dibesarkan</b>, bukan kos atau tempat tinggal selama kuliah.',items:[
+ {sec:2,title:'Rumah keluarga',intro:'Pertanyaan berikut tentang <b>rumah keluarga Anda saat ini</b> (rumah orang tua atau wali, tempat Anda biasanya pulang), bukan kos atau tempat tinggal selama kuliah.',items:[
   {id:'aset',t:'grid',l:'Apakah rumah tangga keluarga Anda memiliki barang berikut?'},
   {id:'rumah',t:'sel',l:'Status kepemilikan rumah',o:[[1,'Milik sendiri'],[2,'Kontrak atau sewa'],[3,'Bebas sewa'],[4,'Rumah dinas'],[5,'Lainnya']]},
   {id:'lantai',t:'sel',l:'Jenis lantai terluas',o:[[1,'Keramik, marmer, atau granit'],[2,'Ubin atau tegel'],[3,'Semen'],[4,'Kayu atau papan'],[5,'Tanah'],[6,'Lainnya']]},
